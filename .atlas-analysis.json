@@ -1,0 +1,132 @@
+{
+  "projectType": "saas",
+  "projectName": "OpenStatus",
+  "projectDescription": "Open-source synthetic monitoring platform with uptime monitoring, status pages, and incident management.",
+  "theme": "aspen",
+  "primaryColor": "#0ea5e9",
+  "lightColor": "#38bdf8",
+  "darkColor": "#0284c7",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Monitoring",
+            "pages": [
+              "monitoring/overview",
+              "monitoring/http-monitors",
+              "monitoring/regions",
+              "monitoring/assertions",
+              "monitoring/private-locations"
+            ]
+          },
+          {
+            "group": "Status Pages",
+            "pages": [
+              "status-pages/overview",
+              "status-pages/customization",
+              "status-pages/custom-domain",
+              "status-pages/subscribers"
+            ]
+          },
+          {
+            "group": "Incidents & Maintenance",
+            "pages": [
+              "incidents/overview",
+              "incidents/management",
+              "incidents/maintenance-windows"
+            ]
+          },
+          {
+            "group": "Notifications",
+            "pages": [
+              "notifications/overview",
+              "notifications/channels",
+              "notifications/alerting"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/overview",
+              "self-hosting/docker",
+              "self-hosting/coolify",
+              "self-hosting/environment-variables"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/introduction",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/monitors",
+              "api/incidents",
+              "api/maintenances",
+              "api/checks"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Integrations",
+        "groups": [
+          {
+            "group": "Notification Channels",
+            "pages": [
+              "integrations/discord",
+              "integrations/slack",
+              "integrations/pagerduty",
+              "integrations/opsgenie",
+              "integrations/telegram",
+              "integrations/webhook"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Global synthetic monitoring from multiple regions",
+    "HTTP/HTTPS uptime monitoring with custom headers and assertions",
+    "Customizable status pages with custom domains",
+    "Incident management and maintenance windows",
+    "Multi-channel notifications (Slack, Discord, PagerDuty, etc.)",
+    "Private location monitoring with self-hosted checkers",
+    "REST API for programmatic access",
+    "Docker-based self-hosting options",
+    "Real-time performance analytics with Tinybird",
+    "Monitoring as code with YAML configuration"
+  ],
+  "publicApiSurface": [
+    "POST /v1/check/http - Run synthetic HTTP check",
+    "GET /v1/incidents - List all incidents",
+    "GET /v1/incidents/{id} - Get incident details",
+    "PUT /v1/incidents/{id} - Update incident",
+    "GET /v1/maintenances - List maintenance windows",
+    "POST /v1/maintenances - Create maintenance window",
+    "GET /v1/maintenances/{id} - Get maintenance details",
+    "ConnectRPC endpoints for monitors and status pages",
+    "Public status page API endpoints",
+    "Webhook notifications",
+    "Slack bot commands"
+  ]
+}
